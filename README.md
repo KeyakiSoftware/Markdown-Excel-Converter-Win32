@@ -28,6 +28,8 @@ Markdown Excel Converter は、Markdown（.md）を Excel（.xlsx）に、Excel 
 - **向きは自動** — .md は Excel に、.xlsx は Markdown に変換します。混ざっていても、まとめて変換できます
 - **見出しごとにシートを分割** — 1 枚のシートにまとめることもできます
 - **数値と日付は計算に使える値に** — 「007」のような番号は、先頭の 0 を残して文字のまま入れます
+- **長い文章も全体が見える** — 表のセルは折り返して表示します
+- **フォントを選べます** — 変換後の Excel で使うフォントを、PC に入っているものから選べます
 - **見たままの表示で Markdown に** — 桁区切り、％、和暦など、Excel の表示形式どおりに書き出します。数式は計算結果になります
 - **結合セルや 2 段の見出しも読みやすく** — 各行に値を入れ、見出しは 1 行にまとめます
 - **書式も引き継ぎ** — Markdown の太字・箇条書き・チェックボックス・コード・引用・リンクを Excel で見やすく表現します
@@ -60,7 +62,7 @@ Microsoft Store 版は、[ストアのページ](https://apps.microsoft.com/deta
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
 ```powershell
-Get-FileHash .\MarkdownExcelConverter_1.0.0_x64.zip
+Get-FileHash .\MarkdownExcelConverter_1.1.0_x64.zip
 ```
 
 ## 使い方
@@ -139,6 +141,8 @@ This repository hosts the executables only; the source code is not public.
 - The direction is automatic: .md becomes Excel and .xlsx becomes Markdown. Mix them and convert many files at once
 - One sheet per heading, or everything on a single sheet
 - Numbers and dates are stored as real values; codes such as 007 keep their leading zeros
+- Long text in table cells wraps, so all of it is visible
+- Choose the font used in the Excel file
 - Excel values are written the way Excel shows them, and formulas become their results
 - Merged cells and two-row headers turn into readable tables
 - Bold text, lists, check boxes, code, quotes and links carry over to Excel
