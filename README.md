@@ -10,10 +10,17 @@ Markdown Excel Converter は、Markdown（.md）を Excel（.xlsx）に、Excel 
 
 ## ダウンロード
 
+### Microsoft Store 版（おすすめ）
+
+<a href="https://apps.microsoft.com/detail/9PCLTBHHLM31?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
+
+- 無料です。インストールも更新も自動で、署名の警告は出ません。
+
+### zip 版（インストール不要）
+
 **[最新版をダウンロード（Releases）](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases/latest)** — `MarkdownExcelConverter_<バージョン>_x64.zip`
 
 - 無料です。広告もありません。インストーラーはありません（zip を展開して使います）。
-- Microsoft Store 版も準備中です。公開したらここでお知らせします。
 - このリポジトリは実行ファイルの配布用です。ソースコードは公開していません。
 
 ## 主な機能
@@ -37,7 +44,9 @@ Markdown Excel Converter は、Markdown（.md）を Excel（.xlsx）に、Excel 
 - Windows 10 バージョン 2004 以降、Windows 11（x64。ARM64 版は用意していません）
 - .NET などのランタイムを別途入れる必要はありません（zip に含まれています）
 
-## インストール
+## インストール（zip 版）
+
+Microsoft Store 版は、[ストアのページ](https://apps.microsoft.com/detail/9PCLTBHHLM31?hl=ja-jp&gl=JP)からインストールするだけです。以下は zip 版の手順です。
 
 1. [Releases](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases/latest) から zip をダウンロードします。
 2. **zip を展開する前に**、zip を右クリック →「プロパティ」→ 下の「セキュリティ: 許可する」にチェック → OK。
@@ -46,7 +55,7 @@ Markdown Excel Converter は、Markdown（.md）を Excel（.xlsx）に、Excel 
 
 > **「Windows によって PC が保護されました」と表示されたら**
 > 署名のないアプリに対する Windows SmartScreen の警告です。「詳細情報」→「実行」で起動できます。
-> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。Microsoft Store 版の公開をお待ちください。
+> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。[Microsoft Store 版](https://apps.microsoft.com/detail/9PCLTBHHLM31?hl=ja-jp&gl=JP)をお使いください。
 
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
@@ -73,9 +82,11 @@ Get-FileHash .\MarkdownExcelConverter_1.0.0_x64.zip
 
 ## アップデートとアンインストール
 
-自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。更新するときは、アプリを終了してフォルダーごと置き換えてください。
+Microsoft Store 版は自動で更新されます。
 
-アンインストールするときは、`MarkdownExcelConverter` フォルダーを削除します。設定も消すときは `%LOCALAPPDATA%\Keyaki Software\Markdown Excel Converter` を削除してください。
+zip 版に自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。更新するときは、アプリを終了してフォルダーごと置き換えてください。
+
+Microsoft Store 版は、Windows の「設定」→「アプリ」→「インストールされているアプリ」から削除します。zip 版をアンインストールするときは、`MarkdownExcelConverter` フォルダーを削除します。設定も消すときは `%LOCALAPPDATA%\Keyaki Software\Markdown Excel Converter` を削除してください。
 
 ## プライバシー
 
@@ -115,7 +126,13 @@ Markdown Excel Converter is a free Windows tool that converts Markdown (.md) to 
 
 ### Download
 
-**[Latest release](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases/latest)** — `MarkdownExcelConverter_<version>_x64.zip`. Free, no ads, no installer. A Microsoft Store version is coming. This repository hosts the executables only; the source code is not public.
+**Microsoft Store (recommended)** — installs and updates automatically:
+
+<a href="https://apps.microsoft.com/detail/9PCLTBHHLM31"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+
+**Zip version** — [latest release](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases/latest), `MarkdownExcelConverter_<version>_x64.zip`. Free, no ads, no installer.
+
+This repository hosts the executables only; the source code is not public.
 
 ### Features
 
@@ -137,13 +154,13 @@ Markdown Excel Converter is a free Windows tool that converts Markdown (.md) to 
 
 Windows 10 version 2004 or later, or Windows 11 (x64; there is no ARM64 build). No runtime to install: it is included in the zip.
 
-### Install
+### Install (zip version)
 
 1. Download the zip from [Releases](https://github.com/KeyakiSoftware/Markdown-Excel-Converter-Win32/releases/latest).
 2. Before extracting it, right-click the zip → Properties → tick "Unblock" → OK (the executables are not code-signed).
 3. Put the extracted `MarkdownExcelConverter` folder anywhere you like and start `MarkdownExcelConverter.exe`.
 
-If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please wait for the Microsoft Store version. You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
+If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please use the [Microsoft Store version](https://apps.microsoft.com/detail/9PCLTBHHLM31). You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
 
 ### Use
 
@@ -153,7 +170,7 @@ Notes: pictures, charts, colors and column widths in Excel files are not kept in
 
 ### Update / uninstall
 
-There are no automatic updates: watch this repository's releases. To update, close the app and replace the folder. To uninstall, delete the folder (and `%LOCALAPPDATA%\Keyaki Software\Markdown Excel Converter` to remove the settings).
+The Microsoft Store version updates automatically and is uninstalled from Windows Settings > Apps. For the zip version there are no automatic updates: watch this repository's releases. To update, close the app and replace the folder. To uninstall, delete the folder (and `%LOCALAPPDATA%\Keyaki Software\Markdown Excel Converter` to remove the settings).
 
 ### Privacy
 
